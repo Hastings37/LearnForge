@@ -4,12 +4,28 @@
 
 当前已实现 Python 静态调用图、变更影响追踪、带精确引句的方法约束、操作者预设的行为验收与符号级检索对照评测。`demo` 无需 API 密钥；真实开放式规划、编码与讲解需要配置模型；飞书需要你自己的应用凭证。演示使用明确标记的合成技术说明和确定性 Provider，不代表真实论文自动复现成功率。
 
+## 浏览器工作台
+
+[启动指南](docs/workbench.md) · [飞书接入](docs/feishu.md) · [架构与数据流](docs/architecture.md)
+
+在浏览器里查看论文引句、源码位置、逐行变更和测试结果。个人模式可直接浏览本机已有的飞书任务。演示模式使用独立目录、脚本模型和合成查询，实际运行 Git 修改与测试，无需 API 密钥。
+
+![LearnForge 离线工作台，显示任务轨迹、检索对比与代码差异](docs/images/workbench.png)
+
+安装 Git 和 uv 后，在 Linux 或 WSL 的项目根目录运行以下命令。Windows 用户可双击 `LearnForge-demo.cmd` 或 `LearnForge-personal.cmd`。
+
+~~~bash
+bash workbench.sh --open
+# 个人模式
+bash workbench.sh --personal --open
+~~~
+
 ## 快速开始
 
 ```bash
 git clone https://github.com/Hastings37/LearnForge.git
 cd LearnForge
-uv sync --extra dev --extra feishu
+uv sync --extra dev --extra feishu --extra web
 uv run learnforge doctor
 uv run learnforge demo
 uv run pytest -q

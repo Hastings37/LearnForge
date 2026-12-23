@@ -132,7 +132,7 @@ print(json.dumps({"cases":len(ranks),"recall_at_1":sum(r==1 for r in ranks)/len(
     return json.loads(value.stdout)
 
 
-async def run_demo(settings: Settings) -> dict:
+async def run_demo(settings: Settings, *, on_queued=None) -> dict:
     # No endpoints, secrets or external repositories are used by this fixture.
     settings = replace(
         settings,
@@ -176,9 +176,11 @@ async def run_demo(settings: Settings) -> dict:
             "attachments": [attachment],
         },
     )
+    if on_queued is not None:
+        on_queued(task)
     before = evaluate_lab(repo)
     started = time.perf_counter()
-    await Worker(settings, store, "demo-worker", ScriptedDemoProvider()).once()
+    await Worker(settings, store, "demo-worker", ScriptedDemoProvider()).once(task_id=task)
     value = store.get_task(task)
     if value["status"] != "completed":
         raise RuntimeError(f"Demo failed: {value['error']}; inspect {settings.home / 'artifacts' / task}")

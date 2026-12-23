@@ -15,12 +15,14 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+web = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "python-multipart>=0.0.20,<1"]
 feishu = ["lark-oapi>=1.5,<2"]
 rag = ["lightrag-hku==1.4.16", "mineru[core]>=3.4.1,<4", "Pillow>=10", "huggingface-hub", "tqdm"]
 dev = ["pytest>=9,<10", "pytest-asyncio>=1.3,<2", "ruff>=0.12,<1"]
 
 [project.scripts]
 learnforge = "learnforge.cli:main"
+learnforge-web = "learnforge.webapp:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/learnforge"]
