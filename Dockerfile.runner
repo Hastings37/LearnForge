@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+# Include LearnForge's test dependencies so the system can validate improvements to its own retriever.
+COPY pyproject.toml README.md LICENSE /opt/learnforge/
+COPY src /opt/learnforge/src
+RUN pip install --no-cache-dir '/opt/learnforge[feishu,dev]'
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPATH=/workspace/src
+WORKDIR /workspace
+CMD ["python3", "-m", "unittest", "discover", "-s", "tests"]

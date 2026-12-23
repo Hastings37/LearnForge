@@ -1,0 +1,17 @@
+{
+  "split": "pilot_bilingual_development",
+  "cases": [
+    {"id":"chunked-exact", "query":"chunked iterable strict batch ValueError", "kind":"code", "critical":true, "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"chunked","grade":3},{"source":"more_itertools/recipes.py","symbol":"take","grade":1}]},
+    {"id":"chunked-cn", "query":"把流式数据按固定长度切成多个列表，最后一组长度可以不足", "kind":"code", "critical":true, "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"chunked","grade":3}]},
+    {"id":"chunked-mixed", "query":"为 chunked 增加严格模式，末尾部分批次抛出 ValueError", "kind":"code", "critical":true, "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"chunked","grade":3}]},
+    {"id":"nested-iterators-cn", "query":"不把子批次收集成列表，按组产出多个子迭代器", "kind":"code", "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"ichunked","grade":3}]},
+    {"id":"look-ahead-cn", "query":"提前看下一个元素同时保留它供后续读取", "kind":"code", "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"peekable.peek","grade":3},{"source":"more_itertools/more.py","symbol":"peekable","grade":2}]},
+    {"id":"sliding-window-en", "query":"windowed overlapping sliding windows step fillvalue", "kind":"code", "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"windowed","grade":3}]},
+    {"id":"deduplicate-cn", "query":"过滤所有以前见过的元素，保持第一次出现的顺序", "kind":"code", "relevant_symbols":[{"source":"more_itertools/recipes.py","symbol":"unique_everseen","grade":3}]},
+    {"id":"variable-sizes-cn", "query":"按提供的长度序列切分同一个迭代器，并能把最后剩下的数据放到最后一组", "kind":"code", "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"split_into","grade":3}]},
+    {"id":"take-en", "query":"take first n items from an iterable and return a list", "kind":"code", "critical":true, "relevant_symbols":[{"source":"more_itertools/recipes.py","symbol":"take","grade":3}]},
+    {"id":"distribution-cn", "query":"将输入中的元素轮流分配到多个输出子迭代器", "kind":"code", "relevant_symbols":[{"source":"more_itertools/more.py","symbol":"distribute","grade":3}]},
+    {"id":"pep-en", "query":"PEP 618 strict length checking zip iteration", "kind":"document", "critical":true, "relevant_sources":["pep618_excerpt.md"]},
+    {"id":"pep-cn", "query":"不同长度的输入在迭代停止时抛出异常的规范", "kind":"document", "relevant_sources":["pep618_excerpt.md"]}
+  ]
+}

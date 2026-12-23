@@ -1,0 +1,29 @@
+{
+  "split": "pilot_translation_development",
+  "cases": [
+    {"id":"bucket-zh","language":"zh","query":"按键值把一个惰性输入分到多个可独立读取的桶中","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"bucket","grade":3}]},
+    {"id":"bucket-mixed","language":"mixed","query":"怎样用 `bucket` 按分组键惰性地拆分输入？","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"bucket","grade":3}]},
+    {"id":"bucket-en","language":"en","query":"lazily partition one input into separately consumable buckets by key","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"bucket","grade":3}]},
+    {"id":"roundrobin-zh","language":"zh","query":"依次从每个输入中取出一个值，跳过已经耗尽的输入，直到全都结束","kind":"code","relevant_symbols":[{"source":"more_itertools/recipes.py","symbol":"roundrobin","grade":3},{"source":"more_itertools/more.py","symbol":"interleave_longest","grade":2}]},
+    {"id":"roundrobin-mixed","language":"mixed","query":"`roundrobin` 怎样轮流读取多个长度不同的迭代器？","kind":"code","critical":true,"relevant_symbols":[{"source":"more_itertools/recipes.py","symbol":"roundrobin","grade":3},{"source":"more_itertools/more.py","symbol":"interleave_longest","grade":2}]},
+    {"id":"roundrobin-en","language":"en","query":"take turns yielding from unequal-length iterables until all are exhausted","kind":"code","relevant_symbols":[{"source":"more_itertools/recipes.py","symbol":"roundrobin","grade":3},{"source":"more_itertools/more.py","symbol":"interleave_longest","grade":2}]},
+    {"id":"collapse-zh","language":"zh","query":"递归展平嵌套序列，同时限制深度并保留指定类型的元素","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"collapse","grade":3}]},
+    {"id":"collapse-mixed","language":"mixed","query":"展开嵌套结构时，如何使用 `base_type` 保留某种类型并限制 `levels`？","kind":"code","critical":true,"relevant_symbols":[{"source":"more_itertools/more.py","symbol":"collapse","grade":3}]},
+    {"id":"collapse-en","language":"en","query":"recursively flatten nested iterables with a depth limit and a non-flattenable base type","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"collapse","grade":3}]},
+    {"id":"seekable-zh","language":"zh","query":"利用已经读取的缓存，把一个迭代器移回此前的位置再次消费","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"seekable.seek","grade":3},{"source":"more_itertools/more.py","symbol":"seekable","grade":2}]},
+    {"id":"seekable-mixed","language":"mixed","query":"怎样调用 `seekable.seek` 回到迭代器以前的位置？","kind":"code","critical":true,"relevant_symbols":[{"source":"more_itertools/more.py","symbol":"seekable.seek","grade":3},{"source":"more_itertools/more.py","symbol":"seekable","grade":2}]},
+    {"id":"seekable-en","language":"en","query":"rewind an iterator to an earlier position using cached items","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"seekable.seek","grade":3},{"source":"more_itertools/more.py","symbol":"seekable","grade":2}]},
+    {"id":"spy-zh","language":"zh","query":"预览输入的前几个元素并返回一个从头开始的可迭代对象","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"spy","grade":3}]},
+    {"id":"spy-mixed","language":"mixed","query":"`spy` 如何预览多个元素同时允许从输入开头重新读取？","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"spy","grade":3}]},
+    {"id":"spy-en","language":"en","query":"look at the first several items and get back an iterator that includes those items","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"spy","grade":3}]},
+    {"id":"side-effect-zh","language":"zh","query":"迭代时调用附带操作并原样产出输入，同时支持遍历前后的回调","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"side_effect","grade":3}]},
+    {"id":"side-effect-mixed","language":"mixed","query":"`side_effect` 在每个元素上执行附带操作，如何配置 `before` 和 `after`？","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"side_effect","grade":3}]},
+    {"id":"side-effect-en","language":"en","query":"apply a side-effect callback while yielding the original items, with start and finish callbacks","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"side_effect","grade":3}]},
+    {"id":"split-at-zh","language":"zh","query":"用谓词识别分隔元素来切分序列，并可以单独返回分隔元素","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"split_at","grade":3}]},
+    {"id":"split-at-mixed","language":"mixed","query":"`split_at` 的 `keep_separator=True` 怎样影响返回的各组？","kind":"code","critical":true,"relevant_symbols":[{"source":"more_itertools/more.py","symbol":"split_at","grade":3}]},
+    {"id":"split-at-en","language":"en","query":"split whenever a predicate matches and optionally yield each separator in its own group","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"split_at","grade":3}]},
+    {"id":"consecutive-zh","language":"zh","query":"按自定义顺序把相邻且连续的整数分成多组","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"consecutive_groups","grade":3}]},
+    {"id":"consecutive-mixed","language":"mixed","query":"传入 `ordering` 时，如何确定两个元素在 `consecutive_groups` 中相邻？","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"consecutive_groups","grade":3}]},
+    {"id":"consecutive-en","language":"en","query":"group consecutive runs of values according to a custom numeric ordering function","kind":"code","relevant_symbols":[{"source":"more_itertools/more.py","symbol":"consecutive_groups","grade":3}]}
+  ]
+}

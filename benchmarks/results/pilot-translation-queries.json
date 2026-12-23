@@ -1,0 +1,91 @@
+{
+  "model": "Helsinki-NLP/opus-mt-zh-en",
+  "revision": "cf109095479db38d6df799875e34039d4938aaa6",
+  "dataset_sha256": "25eb697469ccb471d9773fedef6cf95fb33b8f16a5474ea792b9947c76402824",
+  "queries": {
+    "bucket-zh": {
+      "text": "Press key to enter a inertia into multiple independently readable drums",
+      "restored_literals": [],
+      "translation_ms": 623.999
+    },
+    "bucket-mixed": {
+      "text": "How can `bucket ' be used to split the input inert with the group key?",
+      "restored_literals": [],
+      "translation_ms": 633.565
+    },
+    "roundrobin-zh": {
+      "text": "Removes a value from each input in turn, skips the depleted input until it is all over",
+      "restored_literals": [],
+      "translation_ms": 653.127
+    },
+    "roundrobin-mixed": {
+      "text": "How can `roundrobin' read multiple overlaps of different lengths on a rotational basis?",
+      "restored_literals": [],
+      "translation_ms": 686.011
+    },
+    "collapse-zh": {
+      "text": "Recursive flatten the nested sequence while limiting depth and retaining the specified type of element",
+      "restored_literals": [],
+      "translation_ms": 674.583
+    },
+    "collapse-mixed": {
+      "text": "How can `base_type ' be used when developing an embedded structure to retain a certain type and limit `levels '?",
+      "restored_literals": [],
+      "translation_ms": 878.404
+    },
+    "seekable-zh": {
+      "text": "Use the read cache to move an iterative back to its previous position and consume it again",
+      "restored_literals": [],
+      "translation_ms": 625.276
+    },
+    "seekable-mixed": {
+      "text": "How do you call `seekable.seek ' back to the previous position of the lacter?",
+      "restored_literals": [],
+      "translation_ms": 848.86
+    },
+    "spy-zh": {
+      "text": "Preview the first few elements entered and return a start-up iterative object",
+      "restored_literals": [],
+      "translation_ms": 664.908
+    },
+    "spy-mixed": {
+      "text": "How does `spy ' preview multiple elements while allowing rereading from the beginning of input?",
+      "restored_literals": [],
+      "translation_ms": 713.908
+    },
+    "side-effect-zh": {
+      "text": "Call with side action and input as output over time, while supporting back-to-backs around time",
+      "restored_literals": [],
+      "translation_ms": 805.629
+    },
+    "side-effect-mixed": {
+      "text": "`side_offect ' performs side-actions on each element, how are `before ' and `after ' configured? side_effect",
+      "restored_literals": [
+        "side_effect"
+      ],
+      "translation_ms": 1039.001
+    },
+    "split-at-zh": {
+      "text": "Separating the separated elements by identifying the separated elements with a word, and allowing the separated elements to be returned separately",
+      "restored_literals": [],
+      "translation_ms": 862.483
+    },
+    "split-at-mixed": {
+      "text": "How does the `keep_separator=True ' of `split_at ' influence the returned groups?",
+      "restored_literals": [],
+      "translation_ms": 982.666
+    },
+    "consecutive-zh": {
+      "text": "Split adjacent and continuous integer numbers into multiple groups in custom order",
+      "restored_literals": [],
+      "translation_ms": 565.985
+    },
+    "consecutive-mixed": {
+      "text": "How can two elements be identified next to each other when entering `ordering ' ? consecutive_groups",
+      "restored_literals": [
+        "consecutive_groups"
+      ],
+      "translation_ms": 650.711
+    }
+  }
+}

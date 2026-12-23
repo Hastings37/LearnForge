@@ -1,0 +1,8 @@
+[
+  {"query": "claim lease heartbeat task recovery", "kind": "code", "relevant_sources": ["src/learnforge/store.py"]},
+  {"query": "feishu inbox outbox message deduplication", "kind": "code", "relevant_sources": ["src/learnforge/gateway.py"]},
+  {"query": "PDF page block document ingest", "kind": "code", "relevant_sources": ["src/learnforge/documents.py"]},
+  {"query": "worktree optimistic sha256 write", "kind": "code", "relevant_sources": ["src/learnforge/repository.py"]},
+  {"query": "query tokenize cosine retrieval search", "kind": "code", "relevant_sources": ["src/learnforge/retrieval.py"]},
+  {"query": "paper code improve plan verify", "kind": "code", "relevant_sources": ["src/learnforge/workflows.py"]}
+]

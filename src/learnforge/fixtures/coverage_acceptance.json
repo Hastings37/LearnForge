@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "coverage_discrimination",
+      "kind": "improvement",
+      "argv": ["python3", "-I", "-c", "import json,os,sys; sys.path.insert(0,os.getcwd()); from retrieval import score; good=score('cache eviction','cache eviction'); bad=score('cache eviction','cache '*7); print(json.dumps({'passed':good>bad,'metrics':{'margin':good-bad}}))"]
+    },
+    {
+      "id": "empty_and_tie_contracts",
+      "kind": "invariant",
+      "argv": ["python3", "-I", "-c", "import json,os,sys; sys.path.insert(0,os.getcwd()); from retrieval import score,rank; print(json.dumps({'passed':score('','cache')==0 and rank('cache',['cache','cache'])==[0,1],'metrics':{}}))"]
+    }
+  ]
+}
